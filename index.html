@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boa Noite — Dia 4 💙</title>
+
+  <style>
+    :root {
+      --r1:#001f3f;
+      --r2:#004d99;
+      --r3:#9fc9ff;
+      --txt: #f7eaff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(160deg, var(--r1), var(--r2));
+      color: var(--txt);
+      padding: 25px;
+      overflow-x: hidden;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* efeito circulo brilhante */
+    .glow-layer {
+      position: fixed;
+      width: 300px;
+      height: 300px;
+      top: -60px;
+      right: -60px;
+      background: radial-gradient(circle, var(--r3), transparent);
+      filter: blur(60px);
+      opacity: .45;
+      pointer-events: none;
+    }
+
+    .container{
+      max-width: 600px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1{
+      margin-top: 10px;
+      font-size: 2.4em;
+      text-shadow: 0 0 14px var(--r3);
+      animation: slideDown 1.3s ease;
+    }
+
+    @keyframes slideDown{
+      from{ transform: translateY(-30px); opacity:0; }
+      to{ transform: translateY(0); opacity:1; }
+    }
+
+    /* Primeira letra destacada */
+    .texto::first-letter{
+      font-size: 70px;
+      font-weight: 700;
+      float: left;
+      margin-right: 8px;
+      line-height: 0.7;
+      color: transparent;
+      background: linear-gradient(180deg, #ffffffaa, #ffffff15);
+      -webkit-background-clip: text;
+      -webkit-text-stroke: 1px #ffffff55;
+    }
+
+    .texto{
+      font-size: 1.22em;
+      line-height: 1.8;
+      margin-top: 25px;
+      animation: fadeIn 2s ease;
+    }
+
+    .caixa-secreta{
+      margin-top: 35px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 20px;
+      backdrop-filter: blur(6px);
+      box-shadow: 0 0 18px rgba(0,0,0,0.35);
+      animation: slideUp 1.4s ease;
+    }
+
+    @keyframes slideUp{
+      from{ transform: translateY(40px); opacity:0; }
+      to{ transform: translateY(0); opacity:1; }
+    }
+
+    button{
+      margin-top: 12px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--r3), #ffffff99);
+      color: var(--r1);
+      font-weight: 700;
+      font-size: 1em;
+      cursor: pointer;
+      box-shadow: 0 0 12px var(--r3);
+      transition: .28s;
+    }
+
+    button:hover{
+      transform: scale(1.05);
+      box-shadow: 0 0 18px var(--r3);
+    }
+
+    #segredo{
+      display:none;
+      margin-top: 15px;
+      padding: 18px;
+      background: rgba(255,255,255,0.10);
+      border-radius: 16px;
+      box-shadow: 0 0 16px rgba(0,0,0,0.25);
+      font-size: 1.1em;
+      line-height: 1.7;
+    }
+
+    footer{
+      margin-top: 40px;
+      text-align:center;
+      opacity:0.75;
+      font-size:0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow-layer"></div>
+
+  <div class="container">
+    <h1>Boa Noite, Meu Amor 💙</h1>
+
+    <p class="texto">
+      Eu te amo mais que tudo! Sdds de vc (sim eu te vi hj) Dorme bem minha pricesa, que Deus te proteja hoje e sempre. Até amanhã, bjss bjsss.
+    </p>
+
+    <div class="caixa-secreta">
+      <p style="font-size:1.1em; opacity:0.9;">💌 Mensagem simples mas com carinho:</p>
+
+      <button onclick="toggleSegredo()">Abrir bilhete</button>
+
+      <div id="segredo">
+        <p class="texto" style="margin:0; font-size:1.15em; line-height:1.7;">
+          Eu dessa vez resolvi colocar uma letra de música que acho muito real pois me apaixonei por você desde o começo dessa forma.
+          <hr>
+          No primeiro instante, vi que era amor.
+          No momento em que a gente se encontrou.
+          No segundo instante, vi que era você
+          Já te amo tanto sem te conhecer.
+          É que nos meu sonhos você é a linda.
+          Pessoalmente é mais linda ainda.
+          Nosso amor veio de outras vidas.
+          Eu vou te amar nas outras vidas que virão.
+          É que você nasceu pra ser minha.
+          Vamos dividir uma casinha.
+          Uma cama, dormir de conchinha.
+          Deus abençoou a nossa união.
+          E os anjos cantam nosso amor,
+          Ô-uô, ô-uô, ô-uô,
+          E os anjos cantam nosso amor,
+          Ô-uô, ô-uô, ô-uô
+        </p>
+      </div>
+    </div>
+
+    <div class="foto-box" style="margin-top:35px;background:rgba(255,255,255,0.06);padding:18px;border-radius:18px;backdrop-filter:blur(6px);box-shadow:0 0 18px rgba(0,0,0,0.3);animation:slideUp 1.3s ease;">
+      <p style="margin:0 0 10px 0;font-size:1.1em;opacity:0.85;">📸 Uma foto que sempre me faz sorrir (Que tmb já foi meu papel de parede) </p>
+      <div style="width:100%;height:260px;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,0.12);">
+        <div class="foto-frame" style="position:relative;width:100%;border-radius:18px;overflow:hidden;padding:0;margin:0;">
+          <div class="glow-borda" style="position:absolute;top:0;left:0;width:100%;height:100%;border-radius:18px;pointer-events:none;background:linear-gradient(145deg, rgba(195,155,255,0.55), rgba(255,255,255,0.12));filter:blur(14px);opacity:0.8;z-index:1;"></div>
+
+          <img src="amor.jpeg" alt="Foto" style="width:100%;height:auto;object-fit:contain;border-radius:18px;position:relative;z-index:2;transition:transform .5s ease, filter .5s ease;" class="foto-romantica" />
+        </div>
+
+        <style>
+          .foto-romantica:hover {
+            transform: scale(1.06);
+            filter: brightness(1.15) saturate(1.2);
+          }
+        </style>
+      </div>
+    </div>
+
+    <div class="fofura" style="margin-top:30px;padding:20px;border-radius:18px;background:rgba(255,255,255,0.07);backdrop-filter:blur(6px);box-shadow:0 0 14px rgba(0,0,0,0.25);text-align:center;animation:fadeIn 1.9s ease;">
+      <p style="font-size:1.25em;line-height:1.6;margin:0;opacity:0.9;"> Só queria dizer que: EU TE AMO DMSSSSS DMSSSS.</p>
+    </div>
+
+    <footer>
+      Feito com carinho, para Bruna(Minha princesa). 💙
+    </footer>
+  </div>
+
+  <script>
+    function toggleSegredo(){
+      const s = document.getElementById('segredo');
+      s.style.display = s.style.display === 'none' ? 'block' : 'none';
+    }
+  </script>
+</body>
+</html>
